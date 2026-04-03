@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GestionClient</string>
+    <string name="add_client_form_lastname">nom</string>
+    <string name="add_client_form_button">Ajouter</string>
+</resources>
